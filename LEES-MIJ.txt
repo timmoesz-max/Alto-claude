@@ -4,8 +4,9 @@ ALTO STUDIO — alt-saxofoon oefenapp voor Android (Chrome)
 Wat zit erin
 - Improviseer: begeleiding (pop, dorisch vamp, 12-maten blues, ii-V-I, turnaround, mineur ii-V-i, kwintencyclus)
   in elke toonsoort, live noot-weergave en na afloop een analyse met tips en opdrachten.
-- Partituur: meegeleverde stukken, eigen stukken via MusicXML (.musicxml/.xml/.mxl) of getypte noten.
+- Partituur: meegeleverde stukken, eigen stukken via foto/screenshot, MusicXML (.musicxml/.xml/.mxl) of getypte noten.
   "Stap voor stap" wacht op elke juiste noot, "Op tempo" beoordeelt toonhoogte en timing en keurt je spel goed of af.
+- Toonladders en akkoordbrekingen (knop bij Partituur): kies soort en toonsoort, of alle 12 toonsoorten achter elkaar, en laat je spel per noot beoordelen.
 - Gehoor: intervallen, akkoorden en toonladders herkennen, en melodieen napspelen op je sax.
 - Stemmer: naald, verloop en referentietoon.
 Alle noten zijn geschreven voor alt-sax (klinkt een grote sext lager). Dat is aanpasbaar bij Instellingen.
@@ -21,5 +22,17 @@ Op je telefoon zetten (de microfoon werkt alleen via een https-adres)
 Tips
 - Gebruik een koptelefoon bij improviseren en op tempo spelen, anders hoort de microfoon de begeleiding.
 - Bij Instellingen: stel de gevoeligheid in en kalibreer de vertraging als de timing structureel te vroeg of te laat lijkt.
-- Een foto of pdf van een partituur kan de app niet lezen. Exporteer uit MuseScore als MusicXML, of typ de noten.
-  Typvoorbeeld:  titel=Mijn stuk  tempo=90  maat=4/4  G4:1 A B C5:2 R:1 Bb4:0.5 A G F#4:1
+- Typvoorbeeld:  titel=Mijn stuk  tempo=90  maat=4/4  G4:1 A B C5:2 R:1 Bb4:0.5 A G F#4:1
+  Een | zet je tussen de maten; de app waarschuwt als een maat niet klopt.
+
+Noten uit een foto of screenshot (Partituur > Eigen partituur toevoegen > "Uit foto of screenshot")
+1. Je hebt een eigen API-sleutel van Anthropic nodig. Die staat los van je Claude-abonnement:
+   maak een account op console.anthropic.com, zet er wat tegoed op en maak onder Settings > API keys een sleutel.
+   Plak de sleutel in de app (blijft alleen op je telefoon). Maak liefst een aparte sleutel en stel in de Console een uitgavenlimiet in.
+2. Kies een of meer afbeeldingen (bijvoorbeeld screenshots uit een video, in de goede volgorde) en tik op "Noten uit afbeelding lezen".
+   Dat duurt 20 tot 60 seconden en kost meestal enkele centen. De afbeeldingen gaan rechtstreeks naar Anthropic.
+3. De noten komen in het tekstvak en je ziet meteen een voorbeeld. Controleer dat met de afbeelding en verbeter fouten in het tekstvak.
+   De app meldt maten die niet kloppen en plekken waar Claude onzeker was. Een pdf? Maak er een screenshot van.
+4. Staat het stuk in concertstemming (bv. pianopartij)? Vink dan "klinkende toonhoogte" aan.
+
+Nieuwe versie installeren: open de app met internet, sluit hem helemaal en open hem opnieuw. Hij werkt zichzelf dan bij.
