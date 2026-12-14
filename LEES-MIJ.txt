@@ -26,13 +26,26 @@ Tips
   Een | zet je tussen de maten; de app waarschuwt als een maat niet klopt.
 
 Noten uit een foto of screenshot (Partituur > Eigen partituur toevoegen > "Uit foto of screenshot")
-1. Je hebt een eigen API-sleutel van Anthropic nodig. Die staat los van je Claude-abonnement:
-   maak een account op console.anthropic.com, zet er wat tegoed op en maak onder Settings > API keys een sleutel.
-   Plak de sleutel in de app (blijft alleen op je telefoon). Maak liefst een aparte sleutel en stel in de Console een uitgavenlimiet in.
-2. Kies een of meer afbeeldingen (bijvoorbeeld screenshots uit een video, in de goede volgorde) en tik op "Noten uit afbeelding lezen".
-   Dat duurt 20 tot 60 seconden en kost meestal enkele centen. De afbeeldingen gaan rechtstreeks naar Anthropic.
-3. De noten komen in het tekstvak en je ziet meteen een voorbeeld. Controleer dat met de afbeelding en verbeter fouten in het tekstvak.
-   De app meldt maten die niet kloppen en plekken waar Claude onzeker was. Een pdf? Maak er een screenshot van.
-4. Staat het stuk in concertstemming (bv. pianopartij)? Vink dan "klinkende toonhoogte" aan.
+Er is geen sleutel of extra account nodig. De omzetter is een pagina in je eigen Claude-account en gebruikt je gewone Claude-gebruik.
+1. Tik in de app op "Open de omzetter" (opent in Claude).
+2. Eenmalig: tik in de app op "Kopieer adres van deze app" en plak dat adres onderaan in de omzetter. Het wordt onthouden.
+3. Kies je afbeeldingen (screenshots uit een video, in de goede volgorde). Bij dichte pagina's laat je "Nauwkeurig lezen" aanstaan.
+   Claude vraagt de eerste keer om toestemming. Het lezen duurt een halve tot enkele minuten.
+4. Tik op "Open in Alto Studio". De noten staan dan klaar met een voorbeeld. Werkt de knop niet, kopieer de noten en plak ze in het tekstvak.
+5. Controleer het voorbeeld met je afbeelding. De app meldt maten die niet kloppen. Fouten verbeter je in het tekstvak.
+6. Staat het stuk in concertstemming (bv. pianopartij)? Vink dan "klinkende toonhoogte" aan.
+Lukt het niet? Stuur de screenshots in een gewoon gesprek naar Claude en vraag om de noten in dit formaat. Plak ze daarna in het tekstvak.
+Een eventuele oude API-sleutel wordt bij het openen van de nieuwe versie van je telefoon gewist.
+
+Hele partituur zien en meelopen (Partituur > kies een stuk)
+De partituur staat zoals op papier: standaard 4 maten per regel, het hele stuk op een paar schermen. Met "Weergave: maten per regel" maak je de noten groter (minder maten) of kleiner (meer maten). Draai je telefoon voor nog grotere noten.
+Als je start, verdwijnen de instellingen en blijft de Start/Stop-balk bovenaan staan. De partituur "slaat om" als je bij de onderkant van het scherm komt.
+
+Noten zelf verbeteren (eigen stukken, of een kopie van een stuk uit de app)
+1. Open een stuk en tik op "Noten bewerken" (bij een stuk uit de app: "Kopie bewerken").
+2. Tik op een noot om hem te kiezen. Met de muis sleep je hem omhoog of omlaag. Op de telefoon houd je de noot even ingedrukt en sleep je dan.
+3. Onderin staan knoppen: vorige/volgende noot, een lijn hoger of lager, kruis/herstel/mol, duur, rust, noot erbij en weg.
+4. Alles wordt meteen bewaard. Tik op "Bewerken aan" als je klaar bent.
+Maten die niet kloppen worden in het geel gemeld. Een te korte maat wordt aangevuld met een rust zodat de rest van het stuk op de goede tel blijft staan.
 
 Nieuwe versie installeren: open de app met internet, sluit hem helemaal en open hem opnieuw. Hij werkt zichzelf dan bij.
